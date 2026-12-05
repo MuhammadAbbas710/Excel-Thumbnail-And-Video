@@ -1,0 +1,3 @@
+espeak-ng
+fonts-dejavu-core
+fonts-liberation
